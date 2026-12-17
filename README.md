@@ -28,6 +28,8 @@ Input images are resized to 224×224. Preprocessing (`preprocess_input`) is buil
 
 ![Training curves](images/training_curves.png)
 
+*Validation curves for the baseline CNN and the frozen MobileNetV2 (before fine-tuning). Fine-tuning further improved validation accuracy from ~95.8% to ~97.4%.*
+
 On the test set: macro F1 = 0.965, weighted F1 = 0.975.
 
 ## Error analysis
