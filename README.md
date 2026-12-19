@@ -76,6 +76,5 @@ predict("leaf.jpg")
 - `model/class_names.json`: class labels (index → name)
 - `images/training_curves.png`: validation accuracy curves
 
-## Demo
-
-Coming soon (Hugging Face Spaces).
+**Live demo:**
+[Try it on Hugging Face Spaces](https://huggingface.co/spaces/LamyaOmar90/plant-disease-classifier)
